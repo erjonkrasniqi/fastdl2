@@ -1,0 +1,23 @@
+Release date: 08.04.14
+Counter-Strike 1.6 DM level.
+
+============================================================
+
+title:            Sakura Arch
+file:             dm_sakura_arch.bsp
+author:           *ZeRo* aka Z(Rus)
+email address:    zeromapping@yandex.ru
+URL:              http://zeromapping.narod.ru
+description:      Small DM map, stylized as Asian theme, and look like quke or unreal arena.
+
+============================================================
+
+play information
+
+players:          14 + 14 = 28
+new sounds:       no
+new graphics:     yes
+new models:       yes
+in-game secret:   no
+
+============================================================
